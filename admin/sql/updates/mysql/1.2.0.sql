@@ -1,0 +1,1 @@
+-- v1.2.0 Free Edition schema update (general admission schema verified in install.mysql.utf8.sql)

@@ -1,0 +1,1 @@
+-- v1.3.5: Fix PSR-4 service provider namespace for Joomla 4/5/6 and align SQL schema updates with Free Edition tables

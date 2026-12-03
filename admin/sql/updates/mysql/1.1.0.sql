@@ -1,0 +1,1 @@
+-- v1.1.0 Free Edition schema update (all Free Edition columns are included in install.mysql.utf8.sql)

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="component" method="upgrade">
+	<name>com_flexext_event_tickets</name>
+	<author>FlexExt</author>
+	<creationDate>2026-11</creationDate>
+	<copyright>(C) 2026 FlexExt. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>contact@flexext.dev</authorEmail>
+	<authorUrl>https://flexext.dev</authorUrl>
+	<version>1.3.5</version>
+	<description>Issue general-admission RSVP event tickets with 1/3 A4 portrait PDF passes, HMAC QR codes, and a standalone mobile browser QR check-in scanner.</description>
+	<namespace path="src">FlexExt\Component\Eventtickets</namespace>
+	<install>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+		</sql>
+	</install>
+	<uninstall>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+		</sql>
+	</uninstall>
+	<update>
+		<schemas>
+			<schemapath type="mysql">sql/updates/mysql</schemapath>
+		</schemas>
+	</update>
+	<files folder="site">
+		<folder>language</folder>
+		<folder>src</folder>
+		<folder>tmpl</folder>
+	</files>
+	<media destination="com_flexext_event_tickets" folder="media">
+		<folder>css</folder>
+		<folder>js</folder>
+		<folder>fonts</folder>
+		<folder>images</folder>
+	</media>
+	<administration>
+		<menu img="class:ticket-alt">COM_FLEXEXT_EVENT_TICKETS</menu>
+		<files folder="admin">
+			<folder>language</folder>
+			<folder>services</folder>
+			<folder>sql</folder>
+			<folder>src</folder>
+			<folder>tmpl</folder>
+			<file>config.xml</file>
+			<file>access.xml</file>
+			<file>LICENSE.txt</file>
+		</files>
+	</administration>
+	<updateservers>
+		<server type="extension" priority="1" name="FlexExt Updates">https://flexext.dev/updates/com_flexext_event_tickets.xml</server>
+	</updateservers>
+</extension>

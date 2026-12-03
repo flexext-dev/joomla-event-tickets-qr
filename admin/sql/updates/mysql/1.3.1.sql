@@ -1,0 +1,1 @@
+-- v1.3.1 Automated HTML & Plain Ticket Confirmation Email with 1/3 A4 PDF & ICS Attachments
